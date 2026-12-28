@@ -14,6 +14,7 @@ A patch or pull request has been submitted, but it has not been merged upstream.
 | --- | --- | --- | --- |
 | Translations API: expose installer chooser label and page title | [`wordpress.org`](https://github.com/WordPress/wordpress.org) | [Meta Trac #8557](https://meta.trac.wordpress.org/ticket/8557) · [PR #1569](https://github.com/WordPress/wordpress.org/pull/1569) | [Issue #7](https://github.com/sagnis/upstream-work/issues/7) · API change awaiting upstream review. |
 | Localize installer chooser label and page title | [`wordpress-develop`](https://github.com/WordPress/wordpress-develop) | [Core Trac #67255](https://core.trac.wordpress.org/ticket/67255) · [PR #17192](https://github.com/WordPress/wordpress-develop/pull/17192) | [Issue #5](https://github.com/sagnis/upstream-work/issues/5) · Corresponding Core patch; awaiting upstream review. |
+| Pass the inferred type to the `the_generator` filter | [`wordpress-develop`](https://github.com/WordPress/wordpress-develop) | [Core Trac #67266](https://core.trac.wordpress.org/ticket/67266) · [PR #17224](https://github.com/WordPress/wordpress-develop/pull/17224) | [Issue #1](https://github.com/sagnis/upstream-work/issues/1) · Regression tests added; awaiting upstream review. |
 
 ## Accepted
 
