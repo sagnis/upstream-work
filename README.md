@@ -2,26 +2,9 @@
 
 Public ledger of changes proposed to upstream WordPress projects.
 
-The ledger can include work across multiple repositories. The linked upstream ticket or pull request is the source of truth for the technical discussion.
-
-Contribution ideas and upstream investigations live in the [Issues](https://github.com/sagnis/upstream-work/issues) for this repository. The ledger below intentionally contains only work with a submitted upstream patch or pull request.
-
-## Pre-PR validation
-
-Before pursuing any WordPress Core idea, search Core Trac for recent and related tickets and record whether an existing ticket or patch already covers it. Do not file a duplicate.
-
-Before opening a WordPress Core pull request, run the relevant PHPCS and PHPStan checks locally and resolve all reported errors:
-
-```sh
-composer lint -- <changed-files>
-npm run typecheck:php -- <changed-files>
-```
-
-If the checkout cannot run these commands locally, note that explicitly in the pull request and do not treat syntax checks alone as validation.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the idea and validation workflow.
 
 ## Proposed
-
-A patch or pull request has been submitted, but it has not been merged upstream.
 
 | Change | Repository | Upstream issue / PR | Status note |
 | --- | --- | --- | --- |
@@ -33,23 +16,17 @@ A patch or pull request has been submitted, but it has not been merged upstream.
 
 ## Accepted
 
-The change has been merged upstream.
-
 | Change | Repository | Upstream PR | Status note |
 | --- | --- | --- | --- |
 | Preserve requests across scoped redirects | [`wordpress-playground`](https://github.com/WordPress/wordpress-playground) | [PR #5026](https://github.com/WordPress/wordpress-playground/pull/5026) | Merged 28 December 2026. |
 
 ## Rejected / stalled
 
-Rejected means explicitly declined, closed as unwanted, or withdrawn.
-
-Stalled means there has been no upstream action for 30 days, and there is no productive action remaining on our side.
-
 _No entries yet._
 
 ## Status rules
 
-- **Proposed** — a patch or PR has been submitted.
+- **Proposed** — an upstream patch or PR is open.
 - **Accepted** — the change has been merged upstream.
 - **Rejected** — the change was explicitly declined, closed as unwanted, or withdrawn.
 - **Stalled** — there has been no upstream action for 30 days, and there is no productive action remaining on our side.
