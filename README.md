@@ -22,7 +22,9 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the idea and validation workflow.
 
 ## Rejected / stalled
 
-_No entries yet._
+| Change | Repository | Source | Status note |
+| --- | --- | --- | --- |
+| Clear site-level plugin activation when network-activating | [`wordpress-develop`](https://github.com/WordPress/wordpress-develop) | [Issue #4](https://github.com/sagnis/upstream-work/issues/4) · [Core Trac #14170](https://core.trac.wordpress.org/ticket/14170) | Rejected: Core intentionally preserves site-level activation after network deactivation; current tests under [#65819](https://core.trac.wordpress.org/ticket/65819) codify the opposite behavior. |
 
 ## Status rules
 
