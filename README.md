@@ -4,14 +4,16 @@ Public ledger of changes proposed to upstream WordPress projects.
 
 The ledger can include work across multiple repositories. The linked upstream ticket or pull request is the source of truth for the technical discussion.
 
+Contribution ideas and upstream investigations live in the [Issues](https://github.com/sagnis/upstream-work/issues) for this repository. The ledger below intentionally contains only work with a submitted upstream patch or pull request.
+
 ## Proposed
 
 A patch or pull request has been submitted, but it has not been merged upstream.
 
 | Change | Repository | Upstream issue / PR | Status note |
 | --- | --- | --- | --- |
-| Translations API: expose installer chooser label and page title | [`wordpress.org`](https://github.com/WordPress/wordpress.org) | [Meta Trac #8557](https://meta.trac.wordpress.org/ticket/8557) · [PR #1569](https://github.com/WordPress/wordpress.org/pull/1569) | API change awaiting upstream review. |
-| Localize installer chooser label and page title | [`wordpress-develop`](https://github.com/WordPress/wordpress-develop) | [Core Trac #67255](https://core.trac.wordpress.org/ticket/67255) · [PR #17192](https://github.com/WordPress/wordpress-develop/pull/17192) | Corresponding Core patch; awaiting upstream review. |
+| Translations API: expose installer chooser label and page title | [`wordpress.org`](https://github.com/WordPress/wordpress.org) | [Meta Trac #8557](https://meta.trac.wordpress.org/ticket/8557) · [PR #1569](https://github.com/WordPress/wordpress.org/pull/1569) | [Issue #7](https://github.com/sagnis/upstream-work/issues/7) · API change awaiting upstream review. |
+| Localize installer chooser label and page title | [`wordpress-develop`](https://github.com/WordPress/wordpress-develop) | [Core Trac #67255](https://core.trac.wordpress.org/ticket/67255) · [PR #17192](https://github.com/WordPress/wordpress-develop/pull/17192) | [Issue #5](https://github.com/sagnis/upstream-work/issues/5) · Corresponding Core patch; awaiting upstream review. |
 
 ## Accepted
 
