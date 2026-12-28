@@ -6,6 +6,17 @@ The ledger can include work across multiple repositories. The linked upstream ti
 
 Contribution ideas and upstream investigations live in the [Issues](https://github.com/sagnis/upstream-work/issues) for this repository. The ledger below intentionally contains only work with a submitted upstream patch or pull request.
 
+## Pre-PR validation
+
+Before opening a WordPress Core pull request, run the relevant PHPCS and PHPStan checks locally and resolve all reported errors:
+
+```sh
+composer lint -- <changed-files>
+npm run typecheck:php -- <changed-files>
+```
+
+If the checkout cannot run these commands locally, note that explicitly in the pull request and do not treat syntax checks alone as validation.
+
 ## Proposed
 
 A patch or pull request has been submitted, but it has not been merged upstream.
