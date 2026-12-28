@@ -8,6 +8,8 @@ Contribution ideas and upstream investigations live in the [Issues](https://gith
 
 ## Pre-PR validation
 
+Before pursuing any WordPress Core idea, search Core Trac for recent and related tickets and record whether an existing ticket or patch already covers it. Do not file a duplicate.
+
 Before opening a WordPress Core pull request, run the relevant PHPCS and PHPStan checks locally and resolve all reported errors:
 
 ```sh
