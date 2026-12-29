@@ -13,6 +13,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the idea and validation workflow.
 | Pass the inferred type to the `the_generator` filter | [`wordpress-develop`](https://github.com/WordPress/wordpress-develop) | [Core Trac #67266](https://core.trac.wordpress.org/ticket/67266) · [PR #17224](https://github.com/WordPress/wordpress-develop/pull/17224) | [Issue #1](https://github.com/sagnis/upstream-work/issues/1) · Regression tests added; awaiting upstream review. |
 | Guard missing plugin update response keys | [`wordpress-develop`](https://github.com/WordPress/wordpress-develop) | [Core Trac #67267](https://core.trac.wordpress.org/ticket/67267) · [PR #17225](https://github.com/WordPress/wordpress-develop/pull/17225) | [Issue #3](https://github.com/sagnis/upstream-work/issues/3) · Regression test added; awaiting upstream review. |
 | Filter site table prefixes for legacy multisite layouts | [`wordpress-develop`](https://github.com/WordPress/wordpress-develop) | [Core Trac #51779](https://core.trac.wordpress.org/ticket/51779) · [PR #17226](https://github.com/WordPress/wordpress-develop/pull/17226) | [Issue #6](https://github.com/sagnis/upstream-work/issues/6) · Filter and legacy-prefix regression test added; awaiting upstream review. |
+| Accept loopback ports in `enableMultisite` | [`wordpress-playground`](https://github.com/WordPress/wordpress-playground) | [Issue #5036](https://github.com/WordPress/wordpress-playground/issues/5036) · [PR #5037](https://github.com/WordPress/wordpress-playground/pull/5037) | [Issue #20](https://github.com/sagnis/upstream-work/issues/20) · Loopback-port support with portless Multisite network-domain regression coverage; awaiting upstream review. |
 
 ## Accepted
 
@@ -35,4 +36,4 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the idea and validation workflow.
 
 A stalled entry returns to **Proposed** if upstream activity resumes or a useful next step becomes available.
 
-_Last reviewed: 28 December 2026._
+_Last reviewed: 29 December 2026._
