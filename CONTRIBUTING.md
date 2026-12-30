@@ -38,7 +38,7 @@ Always try to frame and justify an upstream issue, patch, or pull request around
 ## Status workflow
 
 - Keep investigation-only ideas in Issues; do not add them to the ledger.
-- Add an idea to **Proposed** after submitting an upstream patch or pull request.
+- Add an idea to **Proposed** after submitting an upstream patch, pull request, or patch-bearing forum report (including WordPress.org support forum topics with an inline patch).
 - Move it to **Accepted** after upstream merges it.
 - Move it to **Rejected** when upstream explicitly declines, closes, or the proposal is withdrawn.
 - Move it to **Stalled** after 30 days without upstream action when no productive follow-up remains.
