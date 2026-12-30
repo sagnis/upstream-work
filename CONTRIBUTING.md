@@ -26,6 +26,15 @@ npm run typecheck:php
 
 If local dependencies or infrastructure prevent a check, state that in the pull request. Syntax checks alone are not sufficient validation.
 
+## Lead with a generic use case
+
+Always try to frame and justify an upstream issue, patch, or pull request around a **generic, non-Sagnis-specific use case** whenever a real one exists — stock WordPress, default prefixes, default configuration, and ordinary users of the upstream project.
+
+- Verify the generic case empirically before claiming it (minimal reproduction on the unmodified upstream release or `trunk` commit, with run links or logs).
+- Lead titles, problem statements, and impact arguments with that generic case. Mention Sagnis only as supplementary context or test coverage (for example, linking internal tracking), not as the reason upstream should care.
+- Keep the change itself upstream-generic and free of Sagnis-specific conditions or hooks.
+- If a defect only manifests under Sagnis-specific layouts and no genuine generic case exists, say so plainly rather than inventing or overstating one, and describe the exact layout conditions needed to reproduce.
+
 ## Status workflow
 
 - Keep investigation-only ideas in Issues; do not add them to the ledger.
